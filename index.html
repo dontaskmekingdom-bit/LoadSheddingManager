@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Load Shedding Info</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app">
+        <h1>⚡ Load Shedding Schedule</h1>
+
+        <select id="areaSelect">
+            <option value="">Select your area</option>
+            <option value="villageA">Village A</option>
+            <option value="villageB">Village B</option>
+        </select>
+
+        <div class="card" id="infoCard">
+            <p><strong>Power OFF:</strong> <span id="offTime">--</span></p>
+            <p><strong>Power ON:</strong> <span id="onTime">--</span></p>
+            <p><strong>Date:</strong> <span id="date">--</span></p>
+        </div>
+    </div>
+
+    <script type="module" src="./app.js"></script>
+
+</body>
+</html>
