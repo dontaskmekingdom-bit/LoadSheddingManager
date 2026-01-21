@@ -1,6 +1,7 @@
 **# Load-Shedding Time Management System**
 
-
+## Live Demo
+https://state-electricity-control-board.netlify.app
 
 An official-style web application to display real-time load-shedding schedules for rural areas.
 
@@ -67,6 +68,7 @@ An official-style web application to display real-time load-shedding schedules f
 
 
 SRIKRISHNA SRAVAN
+
 
 
 
